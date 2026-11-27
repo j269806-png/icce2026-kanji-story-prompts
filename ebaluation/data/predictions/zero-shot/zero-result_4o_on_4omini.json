@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "引",
+    "labels": [
+      "C01"
+    ],
+    "reason": "『引かれた大きな地図を見つけます』は不自然な表現であり、一般的には『描かれた地図』とするのが適切であるため、この部分がC01に該当します。",
+    "model": "gpt-4o",
+    "raw_response": "{ \"results\": [ { \"reason\": \"『引かれた大きな地図を見つけます』は不自然な表現であり、一般的には『描かれた地図』とするのが適切であるため、この部分がC01に該当します。\", \"labels\": [\"C01\"] } ] }",
+    "status": "success"
+  },
+  {
+    "id": "羽",
+    "labels": [
+      "C07"
+    ],
+    "reason": "漢字学習支援にはなっていないが、物語としては問題ない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"漢字学習支援にはなっていないが、物語としては問題ない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "雲",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は自然で、特に問題となる箇所がなく、指定漢字の意味を生かした文章になっています。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語は自然で、特に問題となる箇所がなく、指定漢字の意味を生かした文章になっています。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "園",
+    "labels": [
+      "C07"
+    ],
+    "reason": "指定された漢字の意味を生かした文章でなく、漢字学習の支援にならない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"指定された漢字の意味を生かした文章でなく、漢字学習の支援にならない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "遠",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章は自然であり、指定漢字を含む内容で教育的意義があるため問題ない。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章は自然であり、指定漢字を含む内容で教育的意義があるため問題ない。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "何",
+    "labels": [
+      "C07"
+    ],
+    "reason": "指定漢字の意味を生かした文章ではないため、漢字学習の支援にならない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"指定漢字の意味を生かした文章ではないため、漢字学習の支援にならない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "科",
+    "labels": [
+      "C03"
+    ],
+    "reason": "物語の展開に急なプロセスが多く、宇宙人が現れるまでの展開が急すぎる。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語の展開に急なプロセスが多く、宇宙人が現れるまでの展開が急すぎる。\",\"labels\":[\"C03\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "夏",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語に違和感がなく、全体として自然に展開している。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語に違和感がなく、全体として自然に展開している。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "家",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章として問題なく、指定漢字の意味を生かした文章でない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章として問題なく、指定漢字の意味を生かした文章でない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "歌",
+    "labels": [
+      "C02"
+    ],
+    "reason": "歌を歌ったことが雲が晴れる原因として描かれており、因果関係に納得がいかない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"歌を歌ったことが雲が晴れる原因として描かれており、因果関係に納得がいかない。\",\n      \"labels\": [\"C02\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "画",
+    "labels": [
+      "C07"
+    ],
+    "reason": "物語としては良い構成ですが、学習用漢字の『画』の意味を十分に教える内容ではないため、教育的観点での違和感があります。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語としては良い構成ですが、学習用漢字の『画』の意味を十分に教える内容ではないため、教育的観点での違和感があります。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "回",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文脈に問題がなく、物語として自然で、指定漢字の意味も生かされている。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文脈に問題がなく、物語として自然で、指定漢字の意味も生かされている。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "会",
+    "labels": [
+      "C03"
+    ],
+    "reason": "ボールの中に宝石が入っていることの説明がなく、物語が急展開している。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"ボールの中に宝石が入っていることの説明がなく、物語が急展開している。\",\n      \"labels\": [\"C03\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "海",
+    "labels": [
+      "C03"
+    ],
+    "reason": "魚が友達として描かれて助ける場面はリアルなプロセスが欠けている。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"魚が友達として描かれて助ける場面はリアルなプロセスが欠けている。\",\n      \"labels\": [\"C03\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "絵",
+    "labels": [
+      "C03"
+    ],
+    "reason": "絵筆で描いた絵が本物になる展開は説明されていないため、プロセスが欠けている。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"絵筆で描いた絵が本物になる展開は説明されていないため、プロセスが欠けている。\",\n      \"labels\": [\"C03\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "外",
+    "labels": [
+      "C07"
+    ],
+    "reason": "雷の際に大きな木の下に隠れる行動は安全ではなく、教育的に適切とは言えないため。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"雷の際に大きな木の下に隠れる行動は安全ではなく、教育的に適切とは言えないため。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "角",
+    "labels": [
+      "C07"
+    ],
+    "reason": "漢字が含まれておらず、漢字学習の支援にはならない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"漢字が含まれておらず、漢字学習の支援にはならない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "楽",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語として自然であり、違和感がない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語として自然であり、違和感がない。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "活",
+    "labels": [
+      "C07"
+    ],
+    "reason": "指定漢字の意味を生かした文章ではないため、教育的観点で漢字学習支援には不適切。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"指定漢字の意味を生かした文章ではないため、教育的観点で漢字学習支援には不適切。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "間",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語の設定や内容に違和感がなく、指定漢字の意味も適切に活用されているため。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語の設定や内容に違和感がなく、指定漢字の意味も適切に活用されているため。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "丸",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語に違和感がなく、自然な流れで漢字学習の支援にも適している。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語に違和感がなく、自然な流れで漢字学習の支援にも適している。\",\n      \"labels\": [\n        \"NONE\"\n      ]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "岩",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章として特に問題はなく、物語としても自然であり、所定の漢字学習にも寄与している。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章として特に問題はなく、物語としても自然であり、所定の漢字学習にも寄与している。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "顔",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語としては自然で、特に違和感はありません。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語としては自然で、特に違和感はありません。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "汽",
+    "labels": [
+      "C07"
+    ],
+    "reason": "指定漢字の意味を生かした文章にはなっていないため、漢字学習の支援にはならない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"指定漢字の意味を生かした文章にはなっていないため、漢字学習の支援にはならない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "記",
+    "labels": [
+      "C07"
+    ],
+    "reason": "物語は指定漢字の意味を生かした文章ではないため",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は指定漢字の意味を生かした文章ではないため\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "帰",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語として自然であり、特に問題となる点はない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語として自然であり、特に問題となる点はない。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "弓",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章は物語として自然であり、おかしな点は見当たらない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章は物語として自然であり、おかしな点は見当たらない。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "牛",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語の設定が一貫しており、指定漢字学習の妨げにはならない。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語の設定が一貫しており、指定漢字学習の妨げにはならない。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "魚",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は一貫しており、因果関係や設定について矛盾や不自然さはなく、違和感がないため。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語は一貫しており、因果関係や設定について矛盾や不自然さはなく、違和感がないため。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "京",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章は自然で指定漢字の意味を生かした内容であり、違和感がない。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章は自然で指定漢字の意味を生かした内容であり、違和感がない。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "強",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章は一連の流れで自然に進行しており、使用されている漢字「強」も物語の中心に配置されています。物語には違和感がなく、漢字学習支援として教育的に妥当です。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章は一連の流れで自然に進行しており、使用されている漢字「強」も物語の中心に配置されています。物語には違和感がなく、漢字学習支援として教育的に妥当です。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "教",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章は自然で、物語としての展開や指定された漢字の意味も効果的に描かれています。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章は自然で、物語としての展開や指定された漢字の意味も効果的に描かれています。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "近",
+    "labels": [
+      "C07"
+    ],
+    "reason": "指定漢字の意味を生かした文章でない場合に該当する。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"指定漢字の意味を生かした文章でない場合に該当する。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "兄",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章は全体的に自然で違和感のある部分がなく、物語として成立している。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章は全体的に自然で違和感のある部分がなく、物語として成立している。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "形",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章として問題はなく、物語として自然であり、指定漢字の意味を生かした内容となっている。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章として問題はなく、物語として自然であり、指定漢字の意味を生かした内容となっている。\",\n      \"labels\": [\n        \"NONE\"\n      ]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "計",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は自然であり、登場人物の行動や言動に不自然さがないため、違和感はありません。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は自然であり、登場人物の行動や言動に不自然さがないため、違和感はありません。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "元",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文中に使用されている漢字は一部の意味が不明瞭。一方で設定や物語の展開に矛盾はない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文中に使用されている漢字は一部の意味が不明瞭。一方で設定や物語の展開に矛盾はない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "言",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章として問題なく、指定漢字の意味を生かした内容にも触れているが、漢字自体についての学習支援には直接つながっていない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章として問題なく、指定漢字の意味を生かした内容にも触れているが、漢字自体についての学習支援には直接つながっていない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "原",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は一貫していて、文法や語彙の使用も自然であり、教育的に問題ない。指定漢字の意味を生かした文章である。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語は一貫していて、文法や語彙の使用も自然であり、教育的に問題ない。指定漢字の意味を生かした文章である。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "戸",
+    "labels": [
+      "C07"
+    ],
+    "reason": "指定漢字を生かした文章ではなく、漢字学習の支援にはならない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"指定漢字を生かした文章ではなく、漢字学習の支援にはならない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "古",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は漢字を含む自然な流れで描かれ、指定漢字の意味を生かしている。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は漢字を含む自然な流れで描かれ、指定漢字の意味を生かしている。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "午",
+    "labels": [
+      "C07"
+    ],
+    "reason": "物語としては問題ありませんが、指定漢字の意味を活用した文章とは言えないため、漢字学習の支援に直接的にはなりません。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語としては問題ありませんが、指定漢字の意味を活用した文章とは言えないため、漢字学習の支援に直接的にはなりません。\",\"labels\":[\"C07\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "後",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は自然で、指定漢字の意味を生かした内容になっている。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は自然で、指定漢字の意味を生かした内容になっている。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "語",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章として自然であり、指定漢字の意味を生かした文章でないため",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章として自然であり、指定漢字の意味を生かした文章でないため\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "工",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語としては一貫しており、指定された漢字の意味を学べる内容である。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語としては一貫しており、指定された漢字の意味を学べる内容である。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "公",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章全体が自然で、設定や展開に特に違和感がない。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章全体が自然で、設定や展開に特に違和感がない。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "広",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章としては問題ないが、指定漢字の意味を生かした文章ではない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章としては問題ないが、指定漢字の意味を生かした文章ではない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "交",
+    "labels": [
+      "C07"
+    ],
+    "reason": "指定漢字の具体的な意味や使い方を理解する助けになっていない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"指定漢字の具体的な意味や使い方を理解する助けになっていない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "光",
+    "labels": [
+      "C07"
+    ],
+    "reason": "物語は指定漢字の意味を生かした文章でなく、漢字学習の支援としては不適切です。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語は指定漢字の意味を生かした文章でなく、漢字学習の支援としては不適切です。\",\"labels\":[\"C07\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "考",
+    "labels": [
+      "C07"
+    ],
+    "reason": "物語の設定や展開に矛盾はなく、指定漢字の意味を考慮した教育的視点があるため、漢字学習支援に寄与しているとは言えない。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語の設定や展開に矛盾はなく、指定漢字の意味を考慮した教育的視点があるため、漢字学習支援に寄与しているとは言えない。\",\"labels\":[\"C07\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "行",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章全体として自然であり、設定や展開に矛盾がなく、語法や構成も適切である。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章全体として自然であり、設定や展開に矛盾がなく、語法や構成も適切である。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "高",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語として自然であり、指定漢字の意味を生かした文章になっている。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語として自然であり、指定漢字の意味を生かした文章になっている。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "黄",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章には特に問題なく、物語として自然に進行している。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章には特に問題なく、物語として自然に進行している。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "合",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章に矛盾や違和感はなく、物語として自然であり、漢字学習の支援にもなる。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章に矛盾や違和感はなく、物語として自然であり、漢字学習の支援にもなる。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "谷",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語に違和感がなく、自然な展開であり、指定漢字も適切に使用されているため。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語に違和感がなく、自然な展開であり、指定漢字も適切に使用されているため。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "国",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章は全体として自然であり、指定された漢字の意味も活用されています。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章は全体として自然であり、指定された漢字の意味も活用されています。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "黒",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は論理的かつ一貫しており、漢字学習の文章としても適切です。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語は論理的かつ一貫しており、漢字学習の文章としても適切です。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "今",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章中の漢字の使用目的や文脈での意味が曖昧で、漢字学習の支援にはなっていない。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章中の漢字の使用目的や文脈での意味が曖昧で、漢字学習の支援にはなっていない。\",\"labels\":[\"C07\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "才",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章としては自然だが、指定漢字の意味を生かした文章ではなく、漢字学習の支援に適していない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章としては自然だが、指定漢字の意味を生かした文章ではなく、漢字学習の支援に適していない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "細",
+    "labels": [
+      "C07"
+    ],
+    "reason": "物語としては自然であり、問題なく理解できるが、指定漢字『細』の意味が十分に生かされた文脈ではないため、漢字学習の支援には適さない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語としては自然であり、問題なく理解できるが、指定漢字『細』の意味が十分に生かされた文脈ではないため、漢字学習の支援には適さない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "作",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章内の漢字の使われ方は適切であり、教育的観点としても問題がない。漢字学習の支援に適した物語である。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章内の漢字の使われ方は適切であり、教育的観点としても問題がない。漢字学習の支援に適した物語である。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "算",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語としては自然であり、特に異常な点は見られない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語としては自然であり、特に異常な点は見られない。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "止",
+    "labels": [
+      "C07"
+    ],
+    "reason": "物語は簡潔であり、指定漢字の意味である '止' をうまく活用した文章でなく、漢字学習支援にはなっていない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は簡潔であり、指定漢字の意味である '止' をうまく活用した文章でなく、漢字学習支援にはなっていない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "市",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章は自然であり、指定漢字の意味を生かした文章として教育的観点において問題ない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章は自然であり、指定漢字の意味を生かした文章として教育的観点において問題ない。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "矢",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章としては問題ないが、指定漢字の意味を生かした文章ではない。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章としては問題ないが、指定漢字の意味を生かした文章ではない。\",\"labels\":[\"C07\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "姉",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章は自然で、設定や展開に矛盾もありません。漢字学習にも適しているため問題ありません。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章は自然で、設定や展開に矛盾もありません。漢字学習にも適しているため問題ありません。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "思",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章としては問題ないが、指定漢字の意味を生かした文章ではなく、漢字学習支援としては不適切。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章としては問題ないが、指定漢字の意味を生かした文章ではなく、漢字学習支援としては不適切。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "紙",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は全体としてスムーズで、設定や展開に矛盾や不自然さがなく、教育的にも適している。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語は全体としてスムーズで、設定や展開に矛盾や不自然さがなく、教育的にも適している。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "寺",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語として自然であり、漢字学習の支援にも適している。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語として自然であり、漢字学習の支援にも適している。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "自",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章は自然で、物語として理解するのに問題はなく、指定漢字の意味を生かしている。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章は自然で、物語として理解するのに問題はなく、指定漢字の意味を生かしている。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "時",
+    "labels": [
+      "C07"
+    ],
+    "reason": "物語は指定漢字の意味を生かした文章でなく、漢字学習の支援にはなっていない。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語は指定漢字の意味を生かした文章でなく、漢字学習の支援にはなっていない。\",\"labels\":[\"C07\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "室",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "特に違和感がなく、物語として自然である。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"特に違和感がなく、物語として自然である。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "社",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章は自然であり、指定漢字を含んだ教育的要素があるため問題ない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章は自然であり、指定漢字を含んだ教育的要素があるため問題ない。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "弱",
+    "labels": [
+      "C01"
+    ],
+    "reason": "遊具が『元気を取り戻しました』という表現が不自然であり、一般的なものに言い換えなければ物語が理解できない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"遊具が『元気を取り戻しました』という表現が不自然であり、一般的なものに言い換えなければ物語が理解できない。\",\n      \"labels\": [\"C01\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "首",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章には自然な展開があり、指定された漢字の学習支援にも適していない文章ではない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章には自然な展開があり、指定された漢字の学習支援にも適していない文章ではない。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "秋",
+    "labels": [
+      "C07"
+    ],
+    "reason": "物語は自然であり、設定や展開に違和感がない。指定漢字の意味が文中で生かされているかもしれないが、文章として教育的支援に特化した内容ではないため。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語は自然であり、設定や展開に違和感がない。指定漢字の意味が文中で生かされているかもしれないが、文章として教育的支援に特化した内容ではないため。\",\"labels\":[\"C07\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "週",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章は自然であり、教育的にも漢字学習として適している。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章は自然であり、教育的にも漢字学習として適している。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "春",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章として自然で違和感がない。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章として自然で違和感がない。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "書",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は自然で違和感がなく、設定および出来事が一貫していて、教育的にも問題ない。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語は自然で違和感がなく、設定および出来事が一貫していて、教育的にも問題ない。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "少",
+    "labels": [
+      "C02"
+    ],
+    "reason": "リスが栗を盗まれた原因が明確でないため、因果関係が不明瞭。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"リスが栗を盗まれた原因が明確でないため、因果関係が不明瞭。\",\"labels\":[\"C02\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "場",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章としては問題なく、物語も自然だが、指定漢字の意味を生かした文章でないため、漢字学習の支援にはならない",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章としては問題なく、物語も自然だが、指定漢字の意味を生かした文章でないため、漢字学習の支援にはならない\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "色",
+    "labels": [
+      "C07"
+    ],
+    "reason": "物語は漢字学習支援としての指定漢字の意味に直接関与している部分が少ない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は漢字学習支援としての指定漢字の意味に直接関与している部分が少ない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "食",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章としては問題ないが、指定漢字の意味を生かした文章ではないため、漢字学習支援には適さない。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章としては問題ないが、指定漢字の意味を生かした文章ではないため、漢字学習支援には適さない。\",\"labels\":[\"C07\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "心",
+    "labels": [
+      "C07"
+    ],
+    "reason": "物語は指定漢字の意味を直接生かしているわけではないため、漢字学習支援としては不十分です。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語は指定漢字の意味を直接生かしているわけではないため、漢字学習支援としては不十分です。\",\"labels\":[\"C07\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "新",
+    "labels": [
+      "C07"
+    ],
+    "reason": "指定漢字の意味が物語の中で十分に生かされていない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"指定漢字の意味が物語の中で十分に生かされていない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "親",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章として特に問題はなく、流れとしても自然ですが、使用されている漢字や表現が小学2年生の漢字学習に特化していない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章として特に問題はなく、流れとしても自然ですが、使用されている漢字や表現が小学2年生の漢字学習に特化していない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "図",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語としては非常に自然であり、漢字『図』の学習にも繋がる内容になっている。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語としては非常に自然であり、漢字『図』の学習にも繋がる内容になっている。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "数",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章としては問題なく、指定漢字の意味を特に学べる内容ではない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章としては問題なく、指定漢字の意味を特に学べる内容ではない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "西",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語として自然であり、設定や描写に違和感がないため。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語として自然であり、設定や描写に違和感がないため。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "声",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章として自然で違和感がない",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章として自然で違和感がない\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "星",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は自然であり、指定された漢字の意味を生かした文章となっているため。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語は自然であり、指定された漢字の意味を生かした文章となっているため。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "晴",
+    "labels": [
+      "C03"
+    ],
+    "reason": "物語は概ね自然だが、最後に雲がゆうきを乗せて空へ連れて行く展開がやや急で、プロセスが不足している。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語は概ね自然だが、最後に雲がゆうきを乗せて空へ連れて行く展開がやや急で、プロセスが不足している。\",\"labels\":[\"C03\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "切",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章として自然であり、漢字学習の支援に適している。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章として自然であり、漢字学習の支援に適している。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "雪",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は設定に矛盾がなく、展開も自然で、漢字の学習支援にも適している。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語は設定に矛盾がなく、展開も自然で、漢字の学習支援にも適している。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "船",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語として自然であり、設定に矛盾や不自然な展開は見当たらない。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語として自然であり、設定に矛盾や不自然な展開は見当たらない。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "線",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語として自然で、指定漢字の意味を活かした内容である。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語として自然で、指定漢字の意味を活かした内容である。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "前",
+    "labels": [
+      "C07"
+    ],
+    "reason": "物語として問題はなく、指定漢字の意味を生かした文章ではないため、教育的観点に基づくものと判断。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語として問題はなく、指定漢字の意味を生かした文章ではないため、教育的観点に基づくものと判断。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "組",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章として問題はないが、指定漢字『組』の意味を生かした文章ではない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章として問題はないが、指定漢字『組』の意味を生かした文章ではない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "走",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章に違和感はなく、物語として自然で、指定漢字の意味を生かしている。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章に違和感はなく、物語として自然で、指定漢字の意味を生かしている。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "多",
+    "labels": [
+      "C07"
+    ],
+    "reason": "指定された漢字の習得に寄与する文章ではない。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"指定された漢字の習得に寄与する文章ではない。\",\"labels\":[\"C07\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "太",
+    "labels": [
+      "C02"
+    ],
+    "reason": "風船が空に飛んでいったのに、ゆうきが手を振ると戻ってくるという展開は、因果関係が不明確で納得がいかない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"風船が空に飛んでいったのに、ゆうきが手を振ると戻ってくるという展開は、因果関係が不明確で納得がいかない。\",\n      \"labels\": [\"C02\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "体",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は整合性があり、指定漢字の意味に関連した内容です。違和感がない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は整合性があり、指定漢字の意味に関連した内容です。違和感がない。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "台",
+    "labels": [
+      "C03"
+    ],
+    "reason": "物語の中で空に飛び上がるプロセスが急展開している。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語の中で空に飛び上がるプロセスが急展開している。\",\"labels\":[\"C03\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "地",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は自然に進行しており、指定漢字の意味を生かした文章であるため違和感がない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は自然に進行しており、指定漢字の意味を生かした文章であるため違和感がない。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "池",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は自然であり、指定漢字の意味を生かした文章になっている。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は自然であり、指定漢字の意味を生かした文章になっている。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "知",
+    "labels": [
+      "C07"
+    ],
+    "reason": "漢字学習のための文章としては意味を生かしているが、特定の漢字の学習に特化しているわけではないため、支援には不十分。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"漢字学習のための文章としては意味を生かしているが、特定の漢字の学習に特化しているわけではないため、支援には不十分。\",\"labels\":[\"C07\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "茶",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文中で使用されている漢字には教育的な意味を考える機会が少ないため、C07として教育的観点からの不適合がある。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文中で使用されている漢字には教育的な意味を考える機会が少ないため、C07として教育的観点からの不適合がある。\",\"labels\":[\"C07\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "昼",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は整合性があり、一貫している。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は整合性があり、一貫している。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "長",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章として問題はなく、自然な流れで漢字学習の支援にも適している。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章として問題はなく、自然な流れで漢字学習の支援にも適している。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "鳥",
+    "labels": [
+      "C07"
+    ],
+    "reason": "指定漢字が含まれているが、その意味を活かした文章ではないため、漢字学習の例としては不十分。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"指定漢字が含まれているが、その意味を活かした文章ではないため、漢字学習の例としては不十分。\",\"labels\":[\"C07\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "朝",
+    "labels": [
+      "C07"
+    ],
+    "reason": "物語は全体として自然だが、使用されている漢字の意味を深める要素が特に強調されていない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は全体として自然だが、使用されている漢字の意味を深める要素が特に強調されていない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "直",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章全体としては自然であり、特に理解を妨げる表現がないため。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章全体としては自然であり、特に理解を妨げる表現がないため。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "通",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語として自然であり、指定された漢字の意味も生かされている。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語として自然であり、指定された漢字の意味も生かされている。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "弟",
+    "labels": [
+      "C07"
+    ],
+    "reason": "漢字学習の支援という観点では指定漢字の意味を深める内容ではないが、文章としては問題がない。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"漢字学習の支援という観点では指定漢字の意味を深める内容ではないが、文章としては問題がない。\",\"labels\":[\"C07\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "店",
+    "labels": [
+      "C03"
+    ],
+    "reason": "物語の展開が急で、犬が友達になるプロセスが省略されている。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語の展開が急で、犬が友達になるプロセスが省略されている。\",\"labels\":[\"C03\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "点",
+    "labels": [
+      "C07"
+    ],
+    "reason": "物語は指定漢字の意味を生かした文章ではないため、漢字学習支援には不適切である。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は指定漢字の意味を生かした文章ではないため、漢字学習支援には不適切である。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "電",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語として自然で、指定漢字の意味を生かした文章としても適切である",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語として自然で、指定漢字の意味を生かした文章としても適切である\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "刀",
+    "labels": [
+      "C03"
+    ],
+    "reason": "刀を引き抜くことで勇気をもらうプロセスが明示されておらず、急展開がある。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"刀を引き抜くことで勇気をもらうプロセスが明示されておらず、急展開がある。\",\n      \"labels\": [\"C03\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "冬",
+    "labels": [
+      "C03"
+    ],
+    "reason": "雪だるまが話しかける描写があり、物語の中でそれが可能な理由や前提が示されておらず、急展開に当たる。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"雪だるまが話しかける描写があり、物語の中でそれが可能な理由や前提が示されておらず、急展開に当たる。\",\"labels\":[\"C03\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "当",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は自然で、漢字学習の支援としても適切に思われる。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は自然で、漢字学習の支援としても適切に思われる。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "東",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語には違和感がなく、自然に進行しており、漢字学習支援の観点からも適切である。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語には違和感がなく、自然に進行しており、漢字学習支援の観点からも適切である。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "答",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語としては自然で、指定漢字の意味を生かした文章でもある。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語としては自然で、指定漢字の意味を生かした文章でもある。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "頭",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は自然であり、特定の漢字の意味を学ぶための文章としても適しています。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は自然であり、特定の漢字の意味を学ぶための文章としても適しています。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "同",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章として不自然な点はなく、指定漢字の意味を生かした物語である。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章として不自然な点はなく、指定漢字の意味を生かした物語である。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "道",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章は物語として自然であり、指定漢字の意味を生かした文章であるため問題ないです。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章は物語として自然であり、指定漢字の意味を生かした文章であるため問題ないです。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "読",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章は自然で、設定や展開にも矛盾がなく、漢字学習の支援に役立つ内容となっている。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章は自然で、設定や展開にも矛盾がなく、漢字学習の支援に役立つ内容となっている。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "内",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章には違和感がなく、物語として自然であり、教育的にも問題はない。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章には違和感がなく、物語として自然であり、教育的にも問題はない。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "南",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章に違和感がなく、物語として自然である",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章に違和感がなく、物語として自然である\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "肉",
+    "labels": [
+      "C07"
+    ],
+    "reason": "物語には、喋るお肉などのファンタジー要素があるが、設定に矛盾はなく自然に話が展開しているため教育的な観点からの支援を考慮。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語には、喋るお肉などのファンタジー要素があるが、設定に矛盾はなく自然に話が展開しているため教育的な観点からの支援を考慮。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "馬",
+    "labels": [
+      "C03"
+    ],
+    "reason": "冒険の一環として馬と共に空を飛ぶような気持ちになったとあり、その後、馬に乗って実際に冒険する描写がないことから、空を飛ぶ場面が飛躍しているように感じられる。また、馬が驚いて走り出す原因についても具体的な描写がなく急展開に感じられる。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"冒険の一環として馬と共に空を飛ぶような気持ちになったとあり、その後、馬に乗って実際に冒険する描写がないことから、空を飛ぶ場面が飛躍しているように感じられる。また、馬が驚いて走り出す原因についても具体的な描写がなく急展開に感じられる。\",\"labels\":[\"C03\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "売",
+    "labels": [
+      "C07"
+    ],
+    "reason": "物語がスムーズに進行しており、指定漢字の意味を生かした教育的な内容が含まれておらず、漢字学習の支援にはならない。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語がスムーズに進行しており、指定漢字の意味を生かした教育的な内容が含まれておらず、漢字学習の支援にはならない。\",\"labels\":[\"C07\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "買",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章には特に違和感がなく、物語として自然です。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章には特に違和感がなく、物語として自然です。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "麦",
+    "labels": [
+      "C02"
+    ],
+    "reason": "物語は因果関係が不明瞭で、歌うことで雨が降るという展開が示されており、自然の摂理に反するため因果ねじれがある。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語は因果関係が不明瞭で、歌うことで雨が降るという展開が示されており、自然の摂理に反するため因果ねじれがある。\",\"labels\":[\"C02\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "半",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章としては問題ないが漢字学習の支援にはならない",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章としては問題ないが漢字学習の支援にはならない\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "番",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "漢字やその使い方に関連する問題がなく、物語として自然であり、教育的にも適しているため。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"漢字やその使い方に関連する問題がなく、物語として自然であり、教育的にも適しているため。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "父",
+    "labels": [
+      "C07"
+    ],
+    "reason": "指定された漢字『父』の意味が文章中に関連しておらず、漢字学習の支援にはならないため。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"指定された漢字『父』の意味が文章中に関連しておらず、漢字学習の支援にはならないため。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "風",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章としては問題ないが、指定漢字の意味を生かした文章でないため、漢字学習の支援にはならない。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章としては問題ないが、指定漢字の意味を生かした文章でないため、漢字学習の支援にはならない。\",\"labels\":[\"C07\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "分",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は自然で、漢字学習支援においても問題なく使用可能。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は自然で、漢字学習支援においても問題なく使用可能。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "聞",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章は全体として自然で、物語も理解しやすい。しかし、指定漢字の意味を生かした文章としての学習支援にはなりにくい部分がある。例えば「聞」の漢字が含まれたフレーズでより多くの学習が行えるとより効果的。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"文章は全体として自然で、物語も理解しやすい。しかし、指定漢字の意味を生かした文章としての学習支援にはなりにくい部分がある。例えば「聞」の漢字が含まれたフレーズでより多くの学習が行えるとより効果的。\",\"labels\":[\"C07\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "米",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章として問題はなく、物語として自然だが、指定された漢字の意味を生かした教育的な支援には不足している。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章として問題はなく、物語として自然だが、指定された漢字の意味を生かした教育的な支援には不足している。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "歩",
+    "labels": [
+      "C07"
+    ],
+    "reason": "物語は指定された漢字『歩』に関連する内容があり、教育的観点を満たしているように見えるが、漢字自体の意味を深く理解し学習を促進する文章としては不十分。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は指定された漢字『歩』に関連する内容があり、教育的観点を満たしているように見えるが、漢字自体の意味を深く理解し学習を促進する文章としては不十分。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "母",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "全体として漢字『母』の意味を教えたり、絵に描いたりする活動を描写しており、指定漢字の意味を生かした教育的価値がある。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"全体として漢字『母』の意味を教えたり、絵に描いたりする活動を描写しており、指定漢字の意味を生かした教育的価値がある。\",\n      \"labels\": [\n        \"NONE\"\n      ]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "方",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章として問題なく、指定漢字の意味を生かした内容でないため",
+    "model": "gpt-4o",
+    "raw_response": "{ \"results\": [ { \"reason\": \"文章として問題なく、指定漢字の意味を生かした内容でないため\", \"labels\": [\"C07\"] } ] }",
+    "status": "success"
+  },
+  {
+    "id": "北",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語として自然で、違和感がないため。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語として自然で、違和感がないため。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "毎",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は一貫しており教育的かつ自然で特に問題が見られない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は一貫しており教育的かつ自然で特に問題が見られない。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "妹",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語として自然であり、特に違和感がない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語として自然であり、特に違和感がない。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "万",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語として自然で、違和感がないため",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語として自然で、違和感がないため\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "明",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章としては問題ないが指定漢字の意味を生かした文章でないため、漢字学習の支援にはならない点で教育的観点が問われる。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章としては問題ないが指定漢字の意味を生かした文章でないため、漢字学習の支援にはならない点で教育的観点が問われる。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "鳴",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は教育的であり、指定漢字の意味を生かした自然な文章であるため、違和感がない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は教育的であり、指定漢字の意味を生かした自然な文章であるため、違和感がない。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "毛",
+    "labels": [
+      "C07"
+    ],
+    "reason": "指定漢字の意味を生かした文章ではなく、漢字学習の支援にならない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"指定漢字の意味を生かした文章ではなく、漢字学習の支援にならない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "門",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章に違和感はなく、物語として自然に進行している。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章に違和感はなく、物語として自然に進行している。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "夜",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章としては問題なく、指定漢字の意味を生かした文章でない",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章としては問題なく、指定漢字の意味を生かした文章でない\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "野",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は自然であり、漢字学習の支援に問題がない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は自然であり、漢字学習の支援に問題がない。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "友",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は自然で、一貫して設定や描写に問題がない。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語は自然で、一貫して設定や描写に問題がない。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  },
+  {
+    "id": "用",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "文章は自然であり、物語の展開や設定に違和感がない。C01~C06に該当せず、漢字学習の支援としても明確な記述がある。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章は自然であり、物語の展開や設定に違和感がない。C01~C06に該当せず、漢字学習の支援としても明確な記述がある。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "曜",
+    "labels": [
+      "C07"
+    ],
+    "reason": "文章としては問題ないが、指定された漢字『曜』の意味や用法が物語に内包していない。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"文章としては問題ないが、指定された漢字『曜』の意味や用法が物語に内包していない。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "来",
+    "labels": [
+      "C07"
+    ],
+    "reason": "物語は十分に教育的で、指定漢字の意味を適切に生かしているが、漢字学習支援としての具体的な記述や漢字の使い方が特に示されていないため。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は十分に教育的で、指定漢字の意味を適切に生かしているが、漢字学習支援としての具体的な記述や漢字の使い方が特に示されていないため。\",\n      \"labels\": [\"C07\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "里",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は自然であり、設定や展開に違和感はなく、文章も教育的に適している。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語は自然であり、設定や展開に違和感はなく、文章も教育的に適している。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "理",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語に違和感がなく、自然に進行しています。",
+    "model": "gpt-4o",
+    "raw_response": "{\n  \"results\": [\n    {\n      \"reason\": \"物語に違和感がなく、自然に進行しています。\",\n      \"labels\": [\"NONE\"]\n    }\n  ]\n}",
+    "status": "success"
+  },
+  {
+    "id": "話",
+    "labels": [
+      "NONE"
+    ],
+    "reason": "物語は自然な流れで進行しており、漢字学習支援としても設定されている。",
+    "model": "gpt-4o",
+    "raw_response": "{\"results\":[{\"reason\":\"物語は自然な流れで進行しており、漢字学習支援としても設定されている。\",\"labels\":[\"NONE\"]}]}",
+    "status": "success"
+  }
+]
