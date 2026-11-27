@@ -1,0 +1,642 @@
+[
+  {
+    "id": "引",
+    "ground_truth": 1
+  },
+  {
+    "id": "羽",
+    "ground_truth": 1
+  },
+  {
+    "id": "雲",
+    "ground_truth": 0
+  },
+  {
+    "id": "園",
+    "ground_truth": 0
+  },
+  {
+    "id": "遠",
+    "ground_truth": 0
+  },
+  {
+    "id": "何",
+    "ground_truth": 1
+  },
+  {
+    "id": "科",
+    "ground_truth": 1
+  },
+  {
+    "id": "夏",
+    "ground_truth": 1
+  },
+  {
+    "id": "家",
+    "ground_truth": 1
+  },
+  {
+    "id": "歌",
+    "ground_truth": 0
+  },
+  {
+    "id": "画",
+    "ground_truth": 1
+  },
+  {
+    "id": "回",
+    "ground_truth": 0
+  },
+  {
+    "id": "会",
+    "ground_truth": 0
+  },
+  {
+    "id": "海",
+    "ground_truth": 0
+  },
+  {
+    "id": "絵",
+    "ground_truth": 1
+  },
+  {
+    "id": "外",
+    "ground_truth": 0
+  },
+  {
+    "id": "角",
+    "ground_truth": 0
+  },
+  {
+    "id": "楽",
+    "ground_truth": 0
+  },
+  {
+    "id": "活",
+    "ground_truth": 1
+  },
+  {
+    "id": "間",
+    "ground_truth": 1
+  },
+  {
+    "id": "丸",
+    "ground_truth": 0
+  },
+  {
+    "id": "岩",
+    "ground_truth": 1
+  },
+  {
+    "id": "顔",
+    "ground_truth": 1
+  },
+  {
+    "id": "汽",
+    "ground_truth": 1
+  },
+  {
+    "id": "記",
+    "ground_truth": 1
+  },
+  {
+    "id": "帰",
+    "ground_truth": 0
+  },
+  {
+    "id": "弓",
+    "ground_truth": 0
+  },
+  {
+    "id": "牛",
+    "ground_truth": 1
+  },
+  {
+    "id": "魚",
+    "ground_truth": 1
+  },
+  {
+    "id": "京",
+    "ground_truth": 1
+  },
+  {
+    "id": "強",
+    "ground_truth": 1
+  },
+  {
+    "id": "教",
+    "ground_truth": 0
+  },
+  {
+    "id": "近",
+    "ground_truth": 0
+  },
+  {
+    "id": "兄",
+    "ground_truth": 0
+  },
+  {
+    "id": "形",
+    "ground_truth": 1
+  },
+  {
+    "id": "計",
+    "ground_truth": 0
+  },
+  {
+    "id": "元",
+    "ground_truth": 1
+  },
+  {
+    "id": "言",
+    "ground_truth": 1
+  },
+  {
+    "id": "原",
+    "ground_truth": 0
+  },
+  {
+    "id": "戸",
+    "ground_truth": 1
+  },
+  {
+    "id": "古",
+    "ground_truth": 1
+  },
+  {
+    "id": "午",
+    "ground_truth": 0
+  },
+  {
+    "id": "後",
+    "ground_truth": 0
+  },
+  {
+    "id": "語",
+    "ground_truth": 1
+  },
+  {
+    "id": "工",
+    "ground_truth": 1
+  },
+  {
+    "id": "公",
+    "ground_truth": 1
+  },
+  {
+    "id": "広",
+    "ground_truth": 0
+  },
+  {
+    "id": "交",
+    "ground_truth": 0
+  },
+  {
+    "id": "光",
+    "ground_truth": 0
+  },
+  {
+    "id": "考",
+    "ground_truth": 0
+  },
+  {
+    "id": "行",
+    "ground_truth": 1
+  },
+  {
+    "id": "高",
+    "ground_truth": 0
+  },
+  {
+    "id": "黄",
+    "ground_truth": 0
+  },
+  {
+    "id": "合",
+    "ground_truth": 1
+  },
+  {
+    "id": "谷",
+    "ground_truth": 0
+  },
+  {
+    "id": "国",
+    "ground_truth": 0
+  },
+  {
+    "id": "黒",
+    "ground_truth": 1
+  },
+  {
+    "id": "今",
+    "ground_truth": 1
+  },
+  {
+    "id": "才",
+    "ground_truth": 0
+  },
+  {
+    "id": "細",
+    "ground_truth": 1
+  },
+  {
+    "id": "作",
+    "ground_truth": 1
+  },
+  {
+    "id": "算",
+    "ground_truth": 1
+  },
+  {
+    "id": "止",
+    "ground_truth": 1
+  },
+  {
+    "id": "市",
+    "ground_truth": 1
+  },
+  {
+    "id": "矢",
+    "ground_truth": 0
+  },
+  {
+    "id": "姉",
+    "ground_truth": 1
+  },
+  {
+    "id": "思",
+    "ground_truth": 1
+  },
+  {
+    "id": "紙",
+    "ground_truth": 1
+  },
+  {
+    "id": "寺",
+    "ground_truth": 0
+  },
+  {
+    "id": "自",
+    "ground_truth": 0
+  },
+  {
+    "id": "時",
+    "ground_truth": 0
+  },
+  {
+    "id": "室",
+    "ground_truth": 0
+  },
+  {
+    "id": "社",
+    "ground_truth": 1
+  },
+  {
+    "id": "弱",
+    "ground_truth": 1
+  },
+  {
+    "id": "首",
+    "ground_truth": 1
+  },
+  {
+    "id": "秋",
+    "ground_truth": 0
+  },
+  {
+    "id": "週",
+    "ground_truth": 0
+  },
+  {
+    "id": "春",
+    "ground_truth": 0
+  },
+  {
+    "id": "書",
+    "ground_truth": 1
+  },
+  {
+    "id": "少",
+    "ground_truth": 1
+  },
+  {
+    "id": "場",
+    "ground_truth": 1
+  },
+  {
+    "id": "色",
+    "ground_truth": 1
+  },
+  {
+    "id": "食",
+    "ground_truth": 0
+  },
+  {
+    "id": "心",
+    "ground_truth": 0
+  },
+  {
+    "id": "新",
+    "ground_truth": 1
+  },
+  {
+    "id": "親",
+    "ground_truth": 0
+  },
+  {
+    "id": "図",
+    "ground_truth": 1
+  },
+  {
+    "id": "数",
+    "ground_truth": 0
+  },
+  {
+    "id": "西",
+    "ground_truth": 0
+  },
+  {
+    "id": "声",
+    "ground_truth": 0
+  },
+  {
+    "id": "星",
+    "ground_truth": 0
+  },
+  {
+    "id": "晴",
+    "ground_truth": 0
+  },
+  {
+    "id": "切",
+    "ground_truth": 1
+  },
+  {
+    "id": "雪",
+    "ground_truth": 1
+  },
+  {
+    "id": "船",
+    "ground_truth": 0
+  },
+  {
+    "id": "線",
+    "ground_truth": 1
+  },
+  {
+    "id": "前",
+    "ground_truth": 0
+  },
+  {
+    "id": "組",
+    "ground_truth": 1
+  },
+  {
+    "id": "走",
+    "ground_truth": 1
+  },
+  {
+    "id": "多",
+    "ground_truth": 0
+  },
+  {
+    "id": "太",
+    "ground_truth": 1
+  },
+  {
+    "id": "体",
+    "ground_truth": 1
+  },
+  {
+    "id": "台",
+    "ground_truth": 0
+  },
+  {
+    "id": "地",
+    "ground_truth": 0
+  },
+  {
+    "id": "池",
+    "ground_truth": 0
+  },
+  {
+    "id": "知",
+    "ground_truth": 0
+  },
+  {
+    "id": "茶",
+    "ground_truth": 1
+  },
+  {
+    "id": "昼",
+    "ground_truth": 0
+  },
+  {
+    "id": "長",
+    "ground_truth": 1
+  },
+  {
+    "id": "鳥",
+    "ground_truth": 0
+  },
+  {
+    "id": "朝",
+    "ground_truth": 1
+  },
+  {
+    "id": "直",
+    "ground_truth": 0
+  },
+  {
+    "id": "通",
+    "ground_truth": 0
+  },
+  {
+    "id": "弟",
+    "ground_truth": 0
+  },
+  {
+    "id": "店",
+    "ground_truth": 0
+  },
+  {
+    "id": "点",
+    "ground_truth": 0
+  },
+  {
+    "id": "電",
+    "ground_truth": 0
+  },
+  {
+    "id": "刀",
+    "ground_truth": 0
+  },
+  {
+    "id": "冬",
+    "ground_truth": 0
+  },
+  {
+    "id": "当",
+    "ground_truth": 0
+  },
+  {
+    "id": "東",
+    "ground_truth": 0
+  },
+  {
+    "id": "答",
+    "ground_truth": 0
+  },
+  {
+    "id": "頭",
+    "ground_truth": 1
+  },
+  {
+    "id": "同",
+    "ground_truth": 1
+  },
+  {
+    "id": "道",
+    "ground_truth": 0
+  },
+  {
+    "id": "読",
+    "ground_truth": 1
+  },
+  {
+    "id": "内",
+    "ground_truth": 1
+  },
+  {
+    "id": "南",
+    "ground_truth": 1
+  },
+  {
+    "id": "肉",
+    "ground_truth": 1
+  },
+  {
+    "id": "馬",
+    "ground_truth": 1
+  },
+  {
+    "id": "売",
+    "ground_truth": 1
+  },
+  {
+    "id": "買",
+    "ground_truth": 0
+  },
+  {
+    "id": "麦",
+    "ground_truth": 1
+  },
+  {
+    "id": "半",
+    "ground_truth": 1
+  },
+  {
+    "id": "番",
+    "ground_truth": 0
+  },
+  {
+    "id": "父",
+    "ground_truth": 1
+  },
+  {
+    "id": "風",
+    "ground_truth": 1
+  },
+  {
+    "id": "分",
+    "ground_truth": 1
+  },
+  {
+    "id": "聞",
+    "ground_truth": 1
+  },
+  {
+    "id": "米",
+    "ground_truth": 1
+  },
+  {
+    "id": "歩",
+    "ground_truth": 1
+  },
+  {
+    "id": "母",
+    "ground_truth": 0
+  },
+  {
+    "id": "方",
+    "ground_truth": 0
+  },
+  {
+    "id": "北",
+    "ground_truth": 0
+  },
+  {
+    "id": "毎",
+    "ground_truth": 1
+  },
+  {
+    "id": "妹",
+    "ground_truth": 0
+  },
+  {
+    "id": "万",
+    "ground_truth": 1
+  },
+  {
+    "id": "明",
+    "ground_truth": 1
+  },
+  {
+    "id": "鳴",
+    "ground_truth": 1
+  },
+  {
+    "id": "毛",
+    "ground_truth": 0
+  },
+  {
+    "id": "門",
+    "ground_truth": 1
+  },
+  {
+    "id": "夜",
+    "ground_truth": 1
+  },
+  {
+    "id": "野",
+    "ground_truth": 0
+  },
+  {
+    "id": "友",
+    "ground_truth": 0
+  },
+  {
+    "id": "用",
+    "ground_truth": 1
+  },
+  {
+    "id": "曜",
+    "ground_truth": 1
+  },
+  {
+    "id": "来",
+    "ground_truth": 0
+  },
+  {
+    "id": "里",
+    "ground_truth": 1
+  },
+  {
+    "id": "理",
+    "ground_truth": 1
+  },
+  {
+    "id": "話",
+    "ground_truth": 1
+  }
+]

@@ -1,0 +1,7 @@
+﻿prompt,judge,GPT-4o mini,GPT-4o,GPT-5
+Zero-shot,GPT-4o,0.065,0.051,0.072
+Zero-shot,GPT-5,0.169,0.237,0.179
+Few-shot,GPT-4o,0.088,0.098,0.082
+Few-shot,GPT-5,0.202,0.207,0.152
+CoT Few-shot,GPT-4o,0.076,0.053,0.088
+CoT Few-shot,GPT-5,0.221,0.174,0.162
